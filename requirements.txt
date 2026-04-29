@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+xgboost
+catboost
+gensim
+spacy
+wordcloud
+umap-learn
+matplotlib
+seaborn
+scipy
